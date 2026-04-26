@@ -59,7 +59,7 @@ Coming soon to **Google Play**. The current release is in private testing — in
 ## Support and feedback
 
 - Bug reports and feature requests: open an [Issue](https://github.com/ExaDevelopers/exalauncher/issues).
-- Direct contact: <devteam@bitforfun.com>
+- Direct contact: <exa.applications@gmail.com>
 
 ## About
 
